@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Vaishnavi
 
-<!--
-**vaishnavighorpade1/vaishnavighorpade1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Engineer  
+📊 Aspiring Data Scientist | ML Enthusiast  
+📍 India  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Python
+- SQL
+- Machine Learning
+- Power BI
+- Statistics
+- Git & GitHub
+
+
+## 📂 Projects
+- Laptop Price Prediction (ML)
+- Sales Data Analysis (Power BI)
+
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/vaishnavighorpade
+- Email: vaishnavighorpade8@gmail.com
